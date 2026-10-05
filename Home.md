@@ -4,10 +4,10 @@ Documentación operativa y técnica del sistema odontológico.
 
 ## Inicio rápido
 
-1. Revisar [Sprint 0](Sprint-0) y completar su alcance antes de implementar funcionalidades.
-2. Seguir el [flujo de trabajo Git](Flujo-de-trabajo).
-3. Consultar el [stack tecnológico objetivo](Stack-tecnologico).
-4. Usar Issues, Milestones y Pull Requests para mantener la trazabilidad.
+1. Consultar la [planificación del equipo](Planificacion-del-equipo), organizada por Sprint y responsable.
+2. Revisar [Sprint 0](Sprint-0), cuyo alcance de configuración ya fue completado.
+3. Seguir el [flujo de trabajo Git](Flujo-de-trabajo) y consultar el [stack tecnológico objetivo](Stack-tecnologico).
+4. Mantener la trazabilidad y el estado del trabajo en Issues, Milestones y Pull Requests.
 
 ## Repositorios
 
